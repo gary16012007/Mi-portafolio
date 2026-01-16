@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Gary Daniels</title>
+    <link rel="icon" type="image/png" href="img/GD.png">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- MENU LATERAL -->
+        <aside class="sidebar">
+            <img src="img/img_perfil.png" alt="Foto de perfil" class="perfil">
+            <div class="brand"> GARY <span>DANIELS</span></div>
+            <ul>
+                <li onclick="mostrarSeccion('inicio')" class="activo">Inicio</li>
+                <li onclick="mostrarSeccion('sobre-mi')">Sobre mí</li>
+                <li onclick="mostrarSeccion('habilidades')">Habilidades</li>
+                <li onclick="mostrarSeccion('proyectos')">Proyectos</li>
+                <li onclick="mostrarSeccion('experiencia')">Experiencia</li>
+                <li onclick="mostrarSeccion('educacion')">Educación</li>
+                <li onclick="mostrarSeccion('contacto')">Contacto</li>
+            </ul>
+        </aside>
+
+
+        <!-- CONTENIDO -->
+        <main class="contenido">
+
+            <section id="inicio" class="seccion activa">
+                <h1>Desarrollador Web y Soluciones Digitales</h1>
+                <p>Soy estudiante de Ingeniería de Software con enfoque en Inteligencia Artificial - SENATI, apasionado
+                    por el desarrollo web y la creación de soluciones digitales que aporten valor real.
+                    Me encanta construir interfaces prácticas, intuitivas y optimizadas, explorando tecnologías modernas
+                    como HTML, CSS, JavaScript y herramientas impulsadas por IA.
+                    Estoy en constante aprendizaje, combinando conocimientos de programación, arquitectura de software y
+                    modelos de IA para desarrollar proyectos que resuelvan problemas, automaticen tareas y mejoren
+                    experiencias de usuario.
+                </p>
+
+                <div class="carousel">
+                    <img src="img/Software-IA.jpg" alt="Foto IA">
+                </div>
+            </section>
+
+            <section id="sobre-mi" class="seccion">
+                <h2>Sobre mí</h2>
+                <p>
+                    <b>Hola, soy Gary Daniels.</b> Estudiante de <b>Ingeniería de Software con mención en Inteligencia
+                        Artificial</b>
+                    en <b>SENATI</b>. Actualmente curso mi formación con un alto compromiso académico y profesional.
+                    <br><br>
+                    Me considero una persona dedicada, responsable y orientada al aprendizaje continuo.
+                    Me gusta mantenerme actualizado en nuevas tecnologías, herramientas modernas y buenas prácticas del
+                    desarrollo de software.
+                    <br><br>
+                    Mi objetivo es seguir fortaleciendo mis conocimientos en programación, inteligencia artificial,
+                    desarrollo web y resolución de problemas reales mediante soluciones tecnológicas eficientes.
+                </p>
+            </section>
+
+            <section id="habilidades" class="seccion">
+                <h2>Habilidades</h2>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <img src="img/html-5.png" alt="HTML">
+                        <span>HTML</span>
+                        <p class="card-text">
+                            Lenguaje base para estructurar sitios web. Define el contenido mediante elementos
+                            como textos, imágenes, enlaces y secciones que el navegador interpreta y muestra.
+                        </p>
+                    </div>
+
+                    <div class="skill-card">
+                        <img src="img/java-script.png" alt="JavaScript">
+                        <span>JavaScript</span>
+                        <p class="card-text">
+                            Lenguaje de programación que añade interactividad a los sitios web. Permite manejar
+                            eventos, modificar el contenido en tiempo real, crear animaciones y validar formularios.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <section id="proyectos" class="seccion">
+                <h2>Proyectos</h2>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <img src="img/proyecto1.png" alt="Proyecto 1">
+                        <span>Landing Page</span>
+                    </div>
+
+                    <div class="skill-card">
+                        <img src="img/proyecto2.png" alt="Proyecto 2">
+                        <span>Sistema Web</span>
+                    </div>
+
+                    <div class="skill-card">
+                        <img src="img/proyecto3.png" alt="Proyecto 3">
+                        <span>App con IA</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="experiencia" class="seccion">
+                <h2>Experiencia</h2>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <img src="img/html-5.png" alt="Freelance">
+                        <span>HTML</span>
+                    </div>
+
+                    <div class="skill-card">
+                        <img src="img/java-script.png" alt="Colaboraciones">
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="skill-card">
+                        <img src="img/python.png" alt="Prácticas">
+                        <span>PYTHON</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="educacion" class="seccion">
+                <h2>Educación</h2>
+
+                <div class="timeline">
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>2024 - Actualidad</h3>
+                            <p>Ingeniería de Software con mención en IA - SENATI (en curso)</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>2019 - 2023</h3>
+                            <p>Educacion secundaria - "RAMON CASTILLA Y MARQUESADO" (completa)</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>2013 - 2019</h3>
+                            <p>Educacion primaria - "RAMON CASTILLA Y MARQUESADO" (completa)</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+
+            <section id="contacto" class="seccion">
+                <h2>Contacto</h2>
+                <div class="redes">
+
+
+                    <a href="https://www.instagram.com/kraven6612?igsh=MXJ6MnFldTY2dGM5Mw==" target="_ blank">
+                        <img src="img/instagram.png" alt="Instagram">
+                    </a>
+
+                    <a href="https://github.com/gary16012007" target="_ blank">
+                        <img src="img/github.png" alt="GitHub">
+                    </a>
+
+                    <a href="https://www.facebook.com/share/1HVhS8qyws/" target="_ blank">
+                        <img src="img/facebook.png" alt="Facebook">
+                    </a>
+
+                    <a href="https://wa.me/51906243847" target="_ blank">
+                        <img src="img/whatsapp.png" alt="WhatsApp">
+                    </a>
+
+                    <a href="mailto:garyhh18162007@gmail.com" target="_ blank">
+                        <img src="img/gmail.png" alt="Correo">
+                    </a>
+
+
+                </div>
+            </section>
+
+
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
